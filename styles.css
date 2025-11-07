@@ -50,6 +50,10 @@ button:hover {
   transition: all 2000ms ease ;
 }
 
+.input-control input {
+  transition: border-color 0.3s ease;
+}
+
 .input-control input:focus {
     outline: 0;
 }
@@ -65,5 +69,5 @@ button:hover {
 .input-control .error {
     color: #ff3860;
     font-size: 14px;
-    height: 13px;
+    height: 16px;
 }
