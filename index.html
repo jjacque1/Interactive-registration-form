@@ -8,10 +8,10 @@
     <script defer src="app.js"></script>
   </head>
   <body>
-    <form action="" id="userForm">
+    <form action="/" id="userForm">
       <!-- --------------Username-------------------->
 
-      <div class="user">
+      <div class="input-control">
         <label for="username">Username:</label>
         <input
           type="text"
@@ -19,25 +19,25 @@
           name="username"
           placeholder="Enter username"
         />
-        <span id="usernameError" class="error-message"></span>
+        <span id="usernameError" class="error"></span>
       </div>
 
       <!-- -------------------Email-------------------->
 
-      <div class="user">
+      <div class="input-control">
         <label for="email">Email:</label>
         <input
-          type="email"
+          type="text"
           id="email"
           name="email"
           placeholder="email@email.com"
         />
-        <span id="emailError" class="error-message"></span>
+        <span id="emailError" class="error"></span>
       </div>
 
       <!-- -------------------Password-------------------->
 
-      <div class="user">
+      <div class="input-control">
         <label for="password">Password:</label>
         <input
           type="password"
@@ -45,12 +45,12 @@
           name="password"
           placeholder="Enter a password"
         />
-        <span id="passwordError" class="error-message"></span>
+        <span id="passwordError" class="error"></span>
       </div>
 
       <!---------------------Confirm Password-------------------->
 
-      <div class="user">
+      <div class="input-control">
         <label for="confirmPassword">Confirm Password:</label>
         <input
           type="confirmPassword"
@@ -58,7 +58,7 @@
           name="password"
           placeholder="re-enter password"
         />
-        <span id="passwordError" class="error-message"></span>
+        <span id="passwordError" class="error"></span>
       </div>
 
       <button type="submit">Submit</button>
