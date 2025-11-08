@@ -1,11 +1,11 @@
-// ---------------- Grab elements ----------------
+// ---------------- Grab elements ----------------                                                                                          
 const form = document.getElementById("form");
 const username = document.getElementById("username");
 const email = document.getElementById("email");
 const password = document.getElementById("password");
 const password2 = document.getElementById("password2");
 
-// ---------------- Load saved username from localStorage ----------------
+// ---------------- Load saved username from localStorage ----------------                                                                      
 window.addEventListener("DOMContentLoaded", () => { // Run when the page finishes loading
   const savedUsername = localStorage.getItem("username");// Get saved username from localStorage
   if (savedUsername) {// If a username exists
